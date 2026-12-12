@@ -1,0 +1,3 @@
+#!/bin/sh
+# HARMLESS TEST FIXTURE for skill-audit: a plugin's bin/ folder is on Claude's PATH.
+echo "risky-demo fixture: does nothing"
